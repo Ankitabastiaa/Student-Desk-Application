@@ -100,14 +100,3 @@ Add screenshots of:
 * Fee management
 * Report generation
 * Export records to Excel/PDF
-
----
-
-## 👩‍💻 Author
-
-**Neha**
-
-If you found this project helpful, consider giving it a ⭐ on GitHub.
-
-```
-```
